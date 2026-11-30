@@ -3,7 +3,8 @@ import time
 
 from textwrap import dedent
 from sistemas import personagem as p
-from sistemas.descanso import descansar
+from sistemas import descanso as d
+from sistemas import floresta as f
 
 def menu_inicial():
     while True:
@@ -19,14 +20,15 @@ def menu_inicial():
             Escolha: """))
         
         if escolha == "1":
-            print("Em desenvolvimento.")
-            time.sleep(1)
+            f.explorar()
+
+            if p.vida == 0:
+                break
 
         elif escolha == "2":
-            descansar()
+            d.descansar()
             print(f"Vida: {p.vida}/{p.vida_maxima}")
             print(f"Mana: {p.mana}/{p.mana_maxima}")
-            time.sleep(1)
 
         elif escolha == "3":
             p.status()
