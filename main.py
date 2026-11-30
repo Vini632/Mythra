@@ -2,7 +2,8 @@ import random
 import time
 
 from textwrap import dedent
-from sistemas.personagem import status
+from sistemas import personagem as p
+from sistemas.descanso import descansar
 
 def menu_inicial():
     while True:
@@ -22,11 +23,13 @@ def menu_inicial():
             time.sleep(1)
 
         elif escolha == "2":
-            print("Em desenvolvimento.")
+            descansar()
+            print(f"Vida: {p.vida}/{p.vida_maxima}")
+            print(f"Mana: {p.mana}/{p.mana_maxima}")
             time.sleep(1)
 
         elif escolha == "3":
-            status()
+            p.status()
 
         elif escolha == "4":
             print('Até mais!')
