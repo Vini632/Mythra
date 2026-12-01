@@ -8,14 +8,9 @@ def explorar():
 
     if numero <= 40:
         print("Você encontrou um monstro:")
-        monstro = m.sortear_monstros()
 
-        print(f"Nome: {monstro['nome']}")
-        print(f"Vida: {monstro['vida']}")
-        print(f"Ataque: {monstro['ataque']}")
-        print(f"Defesa: {monstro['defesa']}")
-        print(f"Experiência: {monstro['experiencia']}")
-        print(f"Ouro: {monstro['ouro']}")
+        monstro = m.sortear_monstros()
+        m.status_monstro(monstro)
 
     elif numero <= 65:
         ouro = random.randint(1, 20)

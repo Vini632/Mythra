@@ -42,3 +42,11 @@ def sortear_monstros():
     monstro_sorteado = random.choice(monstros)
 
     return monstro_sorteado.copy()
+
+def status_monstro(monstro):
+    print(f"Nome: {monstro['nome']}")
+    print(f"Vida: {monstro['vida']}")
+    print(f"Ataque: {monstro['ataque']}")
+    print(f"Defesa: {monstro['defesa']}")
+    print(f"Experiência: {monstro['experiencia']}")
+    print(f"Ouro: {monstro['ouro']}")
