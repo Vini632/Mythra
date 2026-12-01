@@ -1,16 +1,14 @@
 import random
 
 from sistemas import personagem as p
-from sistemas import monstros as m
+from sistemas import combate as c
 
 def explorar():
     numero = random.randint(1, 100)
 
     if numero <= 40:
-        print("Você encontrou um monstro:")
-
-        monstro = m.sortear_monstros()
-        m.status_monstro(monstro)
+        print("Você encontrou um monstro!")
+        c.combate()
 
     elif numero <= 65:
         ouro = random.randint(1, 20)
