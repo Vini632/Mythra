@@ -3,6 +3,7 @@ import random
 from textwrap import dedent
 from sistemas import personagem as p
 from sistemas import monstros as m
+from sistemas import progressao as r
 
 def acoes(monstro):
     acao = input(dedent("""
@@ -30,6 +31,7 @@ def acoes(monstro):
         elif monstro["vida"] == 0:
             p.experiencia += monstro["experiencia"]
             p.ouro += monstro["ouro"]
+            r.verificar_nivel()
 
 
     elif acao == "2":
