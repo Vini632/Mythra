@@ -11,12 +11,13 @@ ataque = 10
 defesa = 5
 
 def status():
+    from sistemas import progressao as r
     print(f"""
 === Status do personagem ===
 
 Nome: {nome}
 Nível: {nivel}
-Experiência: {experiencia}
+Experiência: {experiencia}/{r.experiencia_necessaria()}
 Vida: {vida}/{vida_maxima}
 Mana: {mana}/{mana_maxima}
 Ouro: {ouro}
